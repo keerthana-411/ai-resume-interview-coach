@@ -1,0 +1,7 @@
+gradio
+sentence-transformers
+transformers
+torch
+pypdf
+sentencepiece
+pandas

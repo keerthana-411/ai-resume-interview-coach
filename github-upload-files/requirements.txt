@@ -1,0 +1,7 @@
+streamlit>=1.39
+transformers
+sentence-transformers
+torch
+pypdf
+sentencepiece
+pandas
