@@ -81,4 +81,4 @@ Upload `AI_Resume_Interview_Coach_Colab.ipynb` to colab.research.google.com and 
 Replace this section with your own honest statement, for example: "The initial code structure was developed with the help of an AI assistant (Claude). I reviewed, tested and modified the code, and I wrote [list your own work, such as evaluation, dataset, extensions]."
 
 ## Author
-Your Name, B.Tech CSE (Data Science), Your College
+RACHAPALEM KIRANA KEERTHANA, B.Tech CSE (Data Science), Your College
