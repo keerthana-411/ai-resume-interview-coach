@@ -78,7 +78,8 @@ Upload `AI_Resume_Interview_Coach_Colab.ipynb` to colab.research.google.com and 
 - Deploy on Hugging Face Spaces
 
 ## Development and AI assistance disclosure
-Replace this section with your own honest statement, for example: "The initial code structure was developed with the help of an AI assistant (Claude). I reviewed, tested and modified the code, and I wrote [list your own work, such as evaluation, dataset, extensions]."
+**AI Assistance and Contribution Statement**
 
+The initial code structure and development process were supported by an AI assistant (ChatGPT). I reviewed, understood, tested, and modified the code according to my project requirements. I also worked on understanding the project workflow, organizing the application files, integrating the user interface, and preparing the project documentation. This project helped me improve my practical knowledge of Python, AI-based applications, and application development.
 ## Author
 RACHAPALEM KIRANA KEERTHANA, B.Tech CSE (Data Science), Your College
