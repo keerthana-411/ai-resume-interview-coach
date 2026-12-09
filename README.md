@@ -1,4 +1,4 @@
-# INTERPREPAI
+# ai-resume-interview-coach
 
 An NLP-based platform that analyzes a resume against a job description and runs a mock interview with automated feedback. Built with Hugging Face models.
 
